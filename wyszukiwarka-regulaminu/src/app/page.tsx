@@ -72,10 +72,10 @@ export default function Strona() {
         <p>
           Źródło: {REGULAMIN_WERSJA}. Tomasz Cudzich ·{" "}
           <a
-            href="https://tomaszcudzich.pl"
+            href="https://vlcode.pl"
             className="text-skylos-gold-dim underline underline-offset-2 transition-colors hover:text-skylos-gold"
           >
-            tomaszcudzich.pl
+            vlcode.pl
           </a>
         </p>
       </footer>

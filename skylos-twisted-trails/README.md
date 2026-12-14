@@ -12,7 +12,7 @@ i 101 psów. Zawody: 2–4 października 2026, Świniarsko koło Nowego Sącza.
 | Commity | 324 (30.06 – 10.09.2026) |
 | Kod | ~53 000 linii TypeScriptu w `src`, 300 plików |
 | Ekrany | 45 |
-| Role użytkowników | 13, każda z odrębnym dostępem |
+| Role użytkowników | 11, każda z odrębnym dostępem |
 | Migracje bazy | 75 |
 | Testy | 24 pliki, `node:test` |
 

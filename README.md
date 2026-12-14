@@ -5,7 +5,7 @@ u płacących klientów. To repozytorium pokazuje z nich tyle, ile da się pokaz
 bez cudzych danych: **dwa działające dema z kodem** i **cztery opisy wdrożeń ze
 zrzutami ekranu**.
 
-Strona: [tomaszcudzich.pl](https://tomaszcudzich.pl) · kontakt: tomasz.cudzich@icloud.com
+Strona: [vlcode.pl](https://vlcode.pl) · kontakt: kontakt@vlcode.pl
 
 ---
 
@@ -23,7 +23,7 @@ co widzisz pod linkiem, jest tym, co widzisz w kodzie obok.
 |---|---|---|---|
 | [Wyszukiwarka regulaminu](./wyszukiwarka-regulaminu) | Moduł wyjęty ze SKYLOSA, w produkcji jawny | ✅ produkcyjny, 21 testów | **[wyszukiwarka-regulaminu.vercel.app](https://wyszukiwarka-regulaminu.vercel.app)** |
 | [Konwerter kart flotowych](./konwerter-kart-flotowych) | Całe narzędzie, zanonimizowane | ✅ produkcyjny | **[konwerter-kart-flotowych.vercel.app](https://konwerter-kart-flotowych.vercel.app)** |
-| [SKYLOS Twisted Trails](./skylos-twisted-trails) | Największy system, 13 ról użytkowników | ❌ prywatne | 24 zrzuty ekranu |
+| [SKYLOS Twisted Trails](./skylos-twisted-trails) | Największy system, 11 ról użytkowników | ❌ prywatne | 24 zrzuty ekranu |
 | [Magazyn Opon](./magazyn-opon) | Ewidencja opon dla floty 120 pojazdów | ❌ prywatne | 4 zrzuty ekranu |
 | [System danych floty (PWA)](./system-danych-floty) | Dane techniczne offline w telefonie | ❌ prywatne | opis |
 
@@ -31,7 +31,7 @@ co widzisz pod linkiem, jest tym, co widzisz w kodzie obok.
 
 ## Jak pracuję — i czego nie ukrywam
 
-Dziewięć lat przepracowałem po stronie operacyjnej firm: sprzedaż B2B,
+Osiem lat przepracowałem po stronie operacyjnej firm: sprzedaż B2B,
 administracja, nadzór nad flotą, ewidencja kosztów. Procesy, które dziś
 przenoszę do aplikacji, wcześniej prowadziłem ręcznie — w arkuszu, w Comarch
 Optima i w CRM-ie, który nie był do tego przeznaczony.
@@ -73,5 +73,7 @@ Zanim cokolwiek tu trafiło, przeszło kontrolę:
   w przeglądarce przed zrzutem;
 - jeden zrzut ze SKYLOSA został świadomie pominięty, bo miał w kadrze prywatny
   identyfikator śledzenia zawodnika;
+- na trzech zrzutach SKYLOSA rozmyte są numery chipów psów, numer licencji
+  i telefon organizatora;
 - moduł regulaminu jest jedynym miejscem, gdzie **dane są prawdziwe** — bo to
   jawny regulamin związkowy, a nie czyjeś dane.
