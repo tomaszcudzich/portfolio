@@ -362,6 +362,14 @@ function redSet(data) {
   return set;
 }
 
+// redSet must see the whole file: a meter drop between two days disappears
+// once the data is split into per-day sheets. Returns flags keyed by index in `day`.
+function redSetForDay(all, day) {
+  var rsAll = redSet(all), set = {};
+  day.forEach(function(r,j){ if (rsAll[all.indexOf(r)]) set[j]=true; });
+  return set;
+}
+
 function isGaz(p){ return /GAZ|LPG/i.test(p); }
 
 function dedupFuel(data) {
@@ -594,7 +602,7 @@ function generate(slot) {
       // re-index for this day
       dayData.forEach(function(r,j){r._di=j;});
       var ds = dupeSet(dayData);
-      var rs = redSet(dayData);
+      var rs = redSetForDay(data, dayData);
       var os = buildOrangeSet(dayData, slot !== 's');
       var sheet = buildSheet(dayData, ds, rs, os);
       buildXlsx(sheet.rows, sheet.styles, 'Dane', function(err,blob){
@@ -660,14 +668,14 @@ function generateZ() {
 
 function buildZDay(date, cb) {
   var sAll = state.zs.filter(function(r){return r.date===date;});
-  var mAll = state.zm.filter(function(r){return r.date===date;})
-    .map(function(r,i){return Object.assign({},r,{device:'6',_i:i});});
+  var mSrc = state.zm.filter(function(r){return r.date===date;});
+  var mAll = mSrc.map(function(r,i){return Object.assign({},r,{device:'6',_i:i});});
 
   // re-index
   sAll.forEach(function(r,i){r._i=i;});
 
-  var sDS = dupeSet(sAll), sRS = redSet(sAll);
-  var mDS = dupeSet(mAll), mRS = redSet(mAll);
+  var sDS = dupeSet(sAll), sRS = redSetForDay(state.zs, sAll);
+  var mDS = dupeSet(mAll), mRS = redSetForDay(state.zm, mSrc);
   var sOS = buildOrangeSet(sAll, false);
   var mOS = buildOrangeSet(mAll, true);
 

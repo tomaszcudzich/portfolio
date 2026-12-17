@@ -24,10 +24,10 @@ zamknięciu okresu.
   z awaryjnym przełączeniem, gdy plik jest z drugiego źródła;
 - **wykrywa duplikaty** — ten sam pojazd tankowany dwa razy tego samego dnia —
   i zaznacza je w wygenerowanym arkuszu na zielono;
-- **wyłapuje błędne odczyty licznika** (przebieg mniejszy niż poprzedni) i
-  zaznacza je na czerwono;
+- **wyłapuje błędne odczyty licznika** (przebieg mniejszy niż poprzedni, także
+  między różnymi dniami) i zaznacza je na czerwono;
 - **podświetla pojazdy spoza listy aktywnych rejestracji** na pomarańczowo;
-- pozwala wybrać, które dni wygenerować, i pakuje wiele plików w jedno ZIP;
+- pozwala wybrać, które dni wygenerować — każdy dzień to osobny plik XLSX;
 - **działa w całości w przeglądarce** — dane nie opuszczają komputera
   użytkownika. To nie jest szczegół techniczny, tylko powód, dla którego klient
   mógł zacząć go używać bez pytania kogokolwiek o zgodę.
@@ -53,10 +53,12 @@ Trzema rzeczami, wszystkie z powodu anonimizacji:
 2. **Nazwy docelowych systemów** zastąpione przez `system-A` i `system-B`.
 3. **Logotypy** klienta i operatora kart usunięte.
 
-Reszta pliku — parsery, wykrywanie duplikatów, generowanie XLSX, pakowanie ZIP —
-jest kodem produkcyjnym bez zmian.
+Reszta pliku — parsery, wykrywanie duplikatów, generowanie XLSX — to kod
+produkcyjny. Jedna poprawka z grudnia 2026: cofnięty licznik jest szukany
+w całym pliku, a nie tylko w obrębie jednego dnia, bo przy podziale na dni
+spadek przebiegu między tankowaniami z różnych dni ginął.
 
 ## Stack
 
 `HTML` · `JavaScript` (bez frameworka) · [`SheetJS`](https://sheetjs.com) ·
-[`JSZip`](https://stuk.github.io/jszip/)
+[`JSZip`](https://stuk.github.io/jszip/) (kolory komórek w XLSX)
