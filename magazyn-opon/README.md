@@ -11,16 +11,15 @@ zbudowałem — po nim wrócili po drugi.
 
 ## Problem
 
-Komplety opon prowadzone były w arkuszu, terminy przeglądów pilnowane z pamięci,
-a koszty eksploatacji rozproszone po fakturach. Pytanie „gdzie leżą zdjęte opony
+Komplety opon prowadzone były w arkuszu. Pytanie „gdzie leżą zdjęte opony
 z tego auta i ile mają jeszcze bieżnika” wymagało znalezienia właściwej osoby.
 
 ## Co zbudowałem
 
 - **kartoteki** pojazdów, kierowców i kompletów opon z katalogiem 44 pozycji;
-- **pełna historia wymian sezonowych** — każdy komplet ma swoją oś czasu,
-  z notatkami przy pozycjach;
-- **powiadomienia o terminach** wymian;
+- **stan każdego kompletu** — sezon, miejsce (magazyn, na aucie, u kierowcy,
+  wycofany) i stan bieżnika; przeniesienie kompletu wymaga potwierdzenia stanu;
+- **powiadomienia** o kompletach do wymiany i karta bieżącego sezonu;
 - **eksport CSV** do dalszych rozliczeń;
 - **autoryzacja sesyjna** (NextAuth v5, JWT ważny 30 dni), konta konfigurowane
   zmiennymi środowiskowymi;
@@ -42,6 +41,6 @@ Klient korzysta codziennie i wrócił po [drugi system](../system-danych-floty).
 `Next.js` · `TypeScript` · `Prisma` · `PostgreSQL` (`@prisma/adapter-pg`) ·
 `NextAuth v5` · `Vercel` (wdrożenia, cron)
 
-36 commitów, 6 migracji rozłożonych w czasie — w tym `add_indexes`
-i `add_backup_snapshot`, czyli zmiany robione pod realny ruch, a nie przy
-zakładaniu projektu.
+35 commitów, 6 migracji — w tym `add_indexes` (indeksy pod zapytania panelu,
+dodane przed pierwszym wdrożeniem) i `add_backup_snapshot`, a po uwagach klienta
+opcjonalny VIN i pojazd przy komplecie (komplet może leżeć w magazynie bez auta).

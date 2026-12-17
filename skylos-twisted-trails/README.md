@@ -162,6 +162,6 @@ cicha przerwa wygląda tak samo jak zepsute dopinanie.
 
 ## Stack
 
-`Next.js 16 (App Router)` · `TypeScript` · `Supabase / PostgreSQL` (75 migracji,
-42 polityki RLS) · `Leaflet` · `web-push` · `zod` · `react-hook-form` · `Playwright` ·
+`Next.js 16 (App Router)` · `TypeScript` · `Supabase / PostgreSQL` (127 migracji,
+uprawnienia w politykach RLS) · `Leaflet` · `web-push` · `zod` · `react-hook-form` · `Playwright` ·
 `Vercel` (wdrożenia, cron)

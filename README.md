@@ -23,7 +23,7 @@ co widzisz pod linkiem, jest tym, co widzisz w kodzie obok.
 |---|---|---|---|
 | [Wyszukiwarka regulaminu](./wyszukiwarka-regulaminu) | Moduł wyjęty ze SKYLOSA, w produkcji jawny | ✅ produkcyjny, 21 testów | **[wyszukiwarka-regulaminu.vercel.app](https://wyszukiwarka-regulaminu.vercel.app)** |
 | [Konwerter kart flotowych](./konwerter-kart-flotowych) | Całe narzędzie, zanonimizowane | ✅ produkcyjny | **[konwerter-kart-flotowych.vercel.app](https://konwerter-kart-flotowych.vercel.app)** |
-| [SKYLOS Twisted Trails](./skylos-twisted-trails) | Największy system, 11 ról użytkowników | ❌ prywatne | 24 zrzuty ekranu |
+| [SKYLOS Twisted Trails](./skylos-twisted-trails) | Największy system, 14 ról użytkowników | ❌ prywatne | 24 zrzuty ekranu |
 | [Magazyn Opon](./magazyn-opon) | Ewidencja opon dla floty 120 pojazdów | ❌ prywatne | 4 zrzuty ekranu |
 | [System danych floty (PWA)](./system-danych-floty) | Dane techniczne offline w telefonie | ❌ prywatne | opis |
 
@@ -55,9 +55,10 @@ i w testach, które opisują konkretne wpadki, przez które powstały.
 `Next.js (App Router)` · `TypeScript` · `React` · `PostgreSQL` (schemat, migracje,
 indeksy) · `Supabase` · `Prisma` · `Neon` · `Tailwind CSS` · `PWA / IndexedDB` ·
 autoryzacja sesyjna i `JWT` · `Vercel` (wdrożenia, cron, zmienne środowiskowe) ·
-`Git` · `Playwright`
+`Cloudflare Workers` · `Git` · `Playwright`
 
-Podstawy: `HTML5`, `CSS`, `Python`.
+`Python` i `SQLite` — narzędzia do automatyzacji, np. [job-radar](https://github.com/tomaszcudzich/job-radar).
+Podstawy: `HTML5`, `CSS`.
 
 ---
 
